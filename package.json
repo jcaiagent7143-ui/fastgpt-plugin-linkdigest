@@ -1,0 +1,25 @@
+{
+  "name": "fastgpt-plugin-linkdigest",
+  "version": "0.1.0",
+  "description": "LinkDigest for FastGPT: the link of a video, post or article as text.",
+  "type": "module",
+  "main": "dist/index.js",
+  "scripts": {
+    "build": "fastgpt-plugin build --minify",
+    "check": "fastgpt-plugin check --entry . --output ./dist",
+    "pack": "fastgpt-plugin pack",
+    "test": "vitest run",
+    "type-check": "tsc --noEmit"
+  },
+  "devDependencies": {
+    "@fastgpt-plugin/cli": "0.2.2",
+    "@fastgpt-plugin/sdk-factory": "1.2.0",
+    "typescript": "5.9.3",
+    "vitest": "4.0.18",
+    "zod": "4.6.7"
+  },
+  "pnpm": { "onlyBuiltDependencies": ["esbuild"] },
+  "engines": { "node": ">=22", "pnpm": ">=10" },
+  "packageManager": "pnpm@10.28.2",
+  "license": "MIT"
+}
